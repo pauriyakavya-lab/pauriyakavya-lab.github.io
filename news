@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Daily News</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      padding: 20px;
+    }
+    .news {
+      background: white;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+    h1 {
+      text-align: center;
+    }
+    h2 {
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>📰 Daily News</h1>
+
+<div class="news">
+  <h2>Technology</h2>
+  <ul>
+    <li>AI tools are becoming more popular</li>
+    <li>New smartphones launched this week</li>
+    <li>Cybersecurity is more important than ever</li>
+  </ul>
+</div>
+
+<div class="news">
+  <h2>Sports</h2>
+  <ul>
+    <li>India won the latest cricket match</li>
+    <li>New football season has started</li>
+    <li>Young players are performing well</li>
+  </ul>
+</div>
+
+<div class="news">
+  <h2>World</h2>
+  <ul>
+    <li>Leaders met for global discussions</li>
+    <li>New climate plans announced</li>
+    <li>Countries are improving relations</li>
+  </ul>
+</div>
+
+</body>
+</html>
